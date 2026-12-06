@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional | Portfolio</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 40px;
+      background: #f5f4f1;
+      font-family: Arial, sans-serif;
+      color: #292929;
+    }
+
+  .projects {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-flow: row;
+    gap: 30px;
+    width: 100%;
+  }
+    
+    .project-card {
+      display: block;
+      width: 100%;
+      color: inherit;
+      text-decoration: none;
+    }
+    .project-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <a href="../index.html">Home</a>
+  </header>
+
+  <h1>Professional</h1>
+  <main class="projects">
+
+  <a class="project-card" href="./project-01/">
+    <img
+      src="../assets/images/professional/project-01/page-01.jpg"
+      alt="Project 01"
+    >
+    <h2>Project 01</h2>
+    <p>Professional Project</p>
+  </a>
+
+  <a class="project-card" href="./project-02/">
+    <img
+      src="../assets/images/professional/project-02/page-01.jpg"
+      alt="Project 02"
+    >
+    <h2>Project 02</h2>
+    <p>Professional Project</p>
+  </a>
+  <a class="project-card" href="./project-03/">
+    <img
+      src="../assets/images/professional/project-03/page-01.jpg"
+      alt="Project 03"
+    >
+    <h2>Project 03</h2>
+    <p>Professional Project</p>
+  </a>
+
+    
+</main>
+</body>
+</html>
